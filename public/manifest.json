@@ -1,0 +1,17 @@
+{
+    "id": "/",
+    "name": "erlebt",
+    "short_name": "erlebt",
+    "description": "Bewertungs-Assistent: Fragen zum Besuch beantworten, fertigen Bewertungstext kopieren.",
+    "lang": "de",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "theme_color": "#fafaf9",
+    "background_color": "#fafaf9",
+    "icons": [
+        { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
